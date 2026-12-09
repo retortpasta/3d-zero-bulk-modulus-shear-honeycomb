@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this unrefereed research note using the metadata below."
+title: "3D Zero-Bulk-Modulus Hinged Rhombic-Dodecahedral Honeycomb Retaining >4/5 Shear Modulus"
+type: software
+authors:
+  - family-names: Saito
+    given-names: Yusuke
+date-released: 2026-12-09
+repository-code: "https://github.com/retortpasta/3d-zero-bulk-modulus-shear-honeycomb"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Saito
+      given-names: Yusuke
+  title: "3D Zero-Bulk-Modulus Hinged Rhombic-Dodecahedral Honeycomb Retaining >4/5 Shear Modulus"
+  year: 2026
+  month: 12
+  url: "https://github.com/retortpasta/3d-zero-bulk-modulus-shear-honeycomb/blob/main/paper/main.pdf"

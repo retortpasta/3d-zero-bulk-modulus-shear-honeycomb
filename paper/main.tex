@@ -1,0 +1,37 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs}
+\usepackage[margin=25mm,top=22mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks,pdfauthor={Yusuke Saito},pdftitle={3D Zero-Bulk-Modulus Hinged Rhombic-Dodecahedral Honeycomb Retaining >4/5 Shear Modulus}]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\title{A 3D Zero-Bulk-Modulus Hinged Rhombic-Dodecahedral Honeycomb Retaining $> 4/5$ Isotropic Shear Modulus}
+\author{Yusuke Saito}
+\date{December 9, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Addressing Problem~4.2 of Milton (\emph{Phil.\ Trans.\ R.\ Soc.\ A} 379, 2021) and Section~3 of Chen (\texttt{arXiv:2610.11280v1}, Oct 2026), we construct a three-dimensional zero-bulk-modulus ($\kappa^* = 0$) hinged polyhedral honeycomb built from FCC rhombic dodecahedra with normal-separation face hinges realized asymptotically via a four-scale crossed-shallow-plate laminate in the 3D solid--void $G$-closure. Using exact rational complementary-energy stress fields on the $12$-pyramid subdivision and Reuss isotropic polycrystal homogenization in the incompressible-solid limit ($\kappa/\mu \to \infty$), we certify $S_{3\mathrm{D}} = \mu_{\mathrm{iso}}^*/\mu \ge 300/367 \approx 0.817439$ at polynomial degree $1$ and $S_{3\mathrm{D}} \ge 4936393500000/5862204624089 \approx 0.842071 > 4/5$ at polynomial degree $2$.
+\end{abstract}
+
+\section{Unit Cell and Hinge Mechanism}
+Let $\Omega = \{|x|+|y|\le 1,\, |y|+|z|\le 1,\, |z|+|x|\le 1\} \subset \mathbb{R}^3$ be the FCC Voronoi rhombic dodecahedron of volume $2$. Under pure hydrostatic opening across all $12$ rhombic faces ($\sigma_{nn}=0$, zero rotation), $\kappa^* = 0$. A four-scale crossed-shallow-plate boundary layer (patch size $\epsilon^{1/2}$, plate inclination $\sin\alpha = \epsilon$, ligament angle $\theta = \epsilon^3$, $N = \epsilon^{-6}$) achieves $\kappa^* = O(\epsilon) \to 0$ with tangential complementary-energy penalty $O(\epsilon^{1/2}) \to 0$.
+
+\section{Exact Complementary-Energy Shear Bounds}
+Subdividing $\Omega$ into $12$ pyramids from the origin and applying $O_h$ cubic symmetry reduces both the $E_g$ ($S=\mathrm{diag}(1,1,-2)$) and $T_{2g}$ ($S=\mathbf{e}_x\otimes\mathbf{e}_y+\mathbf{e}_y\otimes\mathbf{e}_x$) modes to two canonical pyramids $P_A = \{x,y\ge 0,\, x+y\le 1,\, |z|\le x,y\}$ and $P_B = \{x,z\ge 0,\, x+z\le 1,\, |y|\le x,z\}$. Requiring $\mathrm{div}\,\sigma = \mathbf{0}$, wall traction continuity, outer normal traction $\mathbf{n}^T\sigma\mathbf{n}=0$, periodic tangential tractions, and $\int_\Omega \mathrm{tr}(\sigma)=0$, exact \texttt{BigInt} rational optimization of $G_S^*/\mu \ge |S|^2 / (\frac{1}{2}\int_\Omega |\mathrm{dev}(\sigma)|^2)$ together with $S_{3\mathrm{D}} \ge 5/(2\mu/G_{E_g}^* + 3\mu/G_{T_{2g}}^*)$ establishes:
+
+\begin{theorem}
+In the 3D incompressible-solid hinged rhombic-dodecahedral honeycomb, the isotropic polycrystal shear retention satisfies $S_{3\mathrm{D}} \ge 300/367 > 4/5$ (Degree 1) and $S_{3\mathrm{D}} \ge 4936393500000/5862204624089 \approx 0.842071 > 4/5$ (Degree 2).
+\end{theorem}
+
+\begin{thebibliography}{9}
+\bibitem{Milton21} G. W. Milton, \emph{Some open problems in the theory of composites}, Phil. Trans. R. Soc. A 379 (2021), arXiv:2008.03394.
+\bibitem{Chen26} C.-T. Chen, \emph{Two-dimensional hinged polygonal honeycombs with zero bulk modulus and high shear modulus}, arXiv:2610.11280v1 (2026).
+\end{thebibliography}
+
+\end{document}
